@@ -1,0 +1,17 @@
+/* Utilities only: the page already has its own reset, and unlayered rules keep them above it. */
+@layer theme;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" source(none);
+@import "tw-animate-css";
+@source "./components";
+@theme inline {
+  --color-background: #fff;
+  --color-foreground: #111;
+  --color-muted-foreground: #6b6b6b;
+  --color-card: #fff;
+  --color-card-foreground: #111;
+  --color-border: #cfcdc8;
+  --color-ring: #b15f2c;
+}
+/* The component also reads these directly. */
+:root { --color-foreground: #111; --color-muted-foreground: #6b6b6b; }

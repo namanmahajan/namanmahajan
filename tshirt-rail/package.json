@@ -1,0 +1,27 @@
+{
+  "name": "tshirt-rail",
+  "private": true,
+  "scripts": {
+    "prints": "node prints.mjs",
+    "check": "tsc --noEmit",
+    "build": "esbuild main.tsx --bundle --minify --format=esm --target=es2022 --jsx=automatic --define:process.env.NODE_ENV=\\\"production\\\" --outfile=../assets/rail.js && tailwindcss -i rail.css -o ../assets/rail.css --minify"
+  },
+  "devDependencies": {
+    "@fontsource/anton": "^5.3.0",
+    "@fontsource/bebas-neue": "^5.3.0",
+    "@fontsource/pacifico": "^5.3.0",
+    "@fontsource/righteous": "^5.3.0",
+    "@fontsource/rozha-one": "^5.3.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "@tailwindcss/cli": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "opentype.js": "^1.3.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "tw-animate-css": "^1.4.0",
+    "typescript": "^7.0.2"
+  }
+}
