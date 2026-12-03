@@ -86,7 +86,7 @@ header nav button{opacity:.8;transition:.35s var(--snap)}
 .vig{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(to bottom,rgba(255,255,255,.35),transparent,rgba(255,255,255,.35))}
 .wm{position:absolute;inset-inline:0;text-align:center;pointer-events:none;user-select:none;font-weight:700;line-height:1;font-size:min(13rem,24vw);white-space:nowrap}
 #home .wm{bottom:7rem;z-index:1;color:rgba(255,255,255,.4)}
-.grid{position:relative;z-index:20;display:flex;flex-direction:column;gap:2rem;padding-top:7rem;padding-bottom:29rem}
+.hgrid{position:relative;z-index:20;display:flex;flex-direction:column;gap:2rem;padding-top:7rem;padding-bottom:29rem}
 .hl{display:flex;flex-direction:column;align-items:flex-start;gap:1.75rem}
 h1{max-width:18ch;font-size:2.25rem;line-height:1}
 .rate{display:flex;align-items:center;gap:.75rem;font-size:.875rem;font-weight:500;color:rgba(17,17,17,.75)}.rate svg{color:var(--accent);font-size:1.1rem}
@@ -135,6 +135,8 @@ article h3{font-size:1.5rem}article p{margin-top:.5rem;max-width:30rem;font-size
 .tags{margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:.5rem}.tags span{border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:.4rem 1rem;font-size:.8rem}
 #work h2{margin-bottom:2rem}.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-bottom:2.5rem}.filters button{border:1px solid #cfcdc8;border-radius:99px;padding:.6rem 1.15rem;font-size:.875rem;font-weight:500;transition:.3s}.filters button:hover{border-color:#111}.filters [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}figcaption span{display:block;font-size:.8rem;font-weight:400;color:rgba(17,17,17,.65)}
 #gallery{columns:1;column-gap:1.5rem}figure{break-inside:avoid;margin-bottom:1.5rem}figure img{width:100%;height:auto;border-radius:1.25rem;background:var(--surface)}figcaption{padding:.75rem .25rem 0;font-size:.95rem;font-weight:500}
+
+#tshirts{padding-bottom:5rem}#tshirts .ctr h2{margin-bottom:1rem}#rail{min-height:26rem}#rail section>.-z-10{display:none}
 
 /* services */
 #services .shell{padding-block:5rem}#services h2{margin:1.25rem 0 3rem;max-width:16ch;font-size:2.25rem}
@@ -192,7 +194,7 @@ article{min-height:30rem;padding:2rem}article h3{font-size:1.875rem}.row{padding
 @media (min-width:768px){.clock{display:flex}h1,.go h2{font-size:3.75rem}.cards,.cols{grid-template-columns:1fr 1fr}.row strong{font-size:2.25rem}.panel{padding-inline:4rem}.panel h2{font-size:2.25rem}.panel li>b{font-size:4.5rem}}
 @media (min-width:1024px){header nav{display:block}.wm{font-size:13rem}
 #home{background:#c9c9c9}.liquid{inset:0;height:auto}
-.grid{display:grid;min-height:100vh;min-height:100lvh;grid-template-columns:repeat(12,1fr);gap:2.5rem;padding-block:9rem 7rem}.hl{grid-column:span 7}.hr{grid-column:span 5;align-items:flex-end}.card,.worked{width:19rem}
+.hgrid{display:grid;min-height:100vh;min-height:100lvh;grid-template-columns:repeat(12,1fr);gap:2.5rem;padding-block:9rem 7rem}.hl{grid-column:span 7}.hr{grid-column:span 5;align-items:flex-end}.card,.worked{width:19rem}
 #about .shell{grid-template-columns:1fr 1fr;padding-block:7rem}.globe{min-height:27rem}.globe>svg{left:-1.5rem;font-size:20rem}
 .sec{padding-bottom:7rem}#services .shell{padding-block:7rem}.row span{display:block}.panel ul{grid-template-columns:repeat(4,1fr)}
 .go{flex-direction:row;align-items:flex-end;justify-content:space-between}.cols{grid-template-columns:1.4fr 1fr 1fr 1.2fr}#gallery{columns:3}}
@@ -235,7 +237,7 @@ article{min-height:30rem;padding:2rem}article h3{font-size:1.875rem}.row{padding
 <section id="home">
 <div class="liquid" id="liquid"><img src="assets/hero-photo.jpg" alt="Naman Mahajan" fetchpriority="high"><canvas aria-hidden="true"></canvas></div>
 <div class="vig"></div><div class="wm" aria-hidden="true">NAMAN</div>
-<div class="shell grid">
+<div class="shell hgrid">
 <div class="hl">
 <div data-r data-gate style="--y:10px;--d:200ms"><span class="eyebrow">Packaging &amp; graphic designer</span></div>
 <h1 class="lines" data-gate><span class="ln" style="--d:250ms"><span>Cartons, labels</span></span><span class="ln" style="--d:370ms"><span>and leaflets,</span></span><span class="ln" style="--d:490ms"><span>ready to print</span></span></h1>
@@ -283,6 +285,21 @@ article{min-height:30rem;padding:2rem}article h3{font-size:1.875rem}.row{padding
 <figure data-c="Branding"><a href="work/id-card-design.jpg"><img src="work/id-card-design.jpg" width="1400" height="1400" loading="lazy" alt="ID card design"></a><figcaption>ID card design<span>Branding</span></figcaption></figure>
 <figure data-c="Branding"><a href="work/t-shirt-design.jpg"><img src="work/t-shirt-design.jpg" width="1400" height="934" loading="lazy" alt="T-shirt design"></a><figcaption>T-shirt design<span>Branding</span></figcaption></figure>
 </div></div></section>
+
+<section id="tshirts"><div class="shell ctr"><span class="eyebrow">T-shirts</span><h2 class="lines"><span class="ln"><span>T-shirt designs</span></span></h2></div>
+<div id="rail"></div>
+<script type="application/json" id="tees">
+[
+{"id": "coffee", "name": "I need coffee", "color": "#1B1B1D", "print": "assets/tees/coffee-white.png", "description": "My coffee artwork in white on black."},
+{"id": "mango", "name": "Aam season", "color": "#1F6B45", "print": "assets/tees/mango.png", "backPrint": "assets/tees/mango-back.png", "description": "A ripe mango for the best months of the year.", "details": ["Concept"]},
+{"id": "inks", "name": "Four inks", "color": "#F7F7F5", "print": "assets/tees/inks.png", "backPrint": "assets/tees/inks-back.png", "description": "The four printing inks, each name in its own colour.", "details": ["Concept"]},
+{"id": "chai", "name": "Garam masala chai", "color": "#7B2430", "print": "assets/tees/chai.png", "backPrint": "assets/tees/chai-back.png", "description": "Chai in Devanagari, with steam rising off the letters.", "details": ["Concept"]},
+{"id": "coffee-blue", "name": "I need coffee, blue", "color": "#B4C2DE", "print": "assets/tees/coffee-purple.png", "description": "The same coffee artwork in purple on light blue."},
+{"id": "dieline", "name": "Some assembly required", "color": "#EDE8DD", "print": "assets/tees/dieline.png", "backPrint": "assets/tees/dieline-back.png", "description": "A carton dieline, with cut lines in pink and folds in blue.", "details": ["Concept"]},
+{"id": "mandu", "name": "Mandu sunset", "color": "#1F3552", "print": "assets/tees/mandu.png", "backPrint": "assets/tees/mandu-back.png", "description": "Domes and arches against a setting sun.", "details": ["Concept"]},
+{"id": "kerning", "name": "rn is not m", "color": "#F0B429", "print": "assets/tees/kerning.png", "backPrint": "assets/tees/kerning-back.png", "description": "A reminder to check your letter spacing.", "details": ["Concept"]}
+]
+</script></section>
 
 <section id="experience"><div class="shell sec"><div class="ctr"><span class="eyebrow">Experience</span><h2 class="lines"><span class="ln"><span>Where I’ve worked</span></span></h2></div>
 <ul class="cards">
@@ -422,6 +439,15 @@ $('#form').onsubmit = e => {
   location.href = 'mailto:namanmahajan44@gmail.com?subject=' + encodeURIComponent('Project from ' + d.get('name')) + '&body=' + encodeURIComponent(d.get('project'));
   e.target.reset(); $('#ask').hidden = true; $('#done').hidden = false;
 };
+
+// T-shirt rail, loaded shortly before it scrolls into view. Its code is in the tshirt-rail folder.
+new IntersectionObserver((es, o) => {
+  if (!es.some(e => e.isIntersecting)) return;
+  o.disconnect();
+  const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'assets/rail.css';
+  css.onload = () => import('./assets/rail.js'); document.head.append(css);
+}, {rootMargin: '900px'}).observe($('#rail'));
+addEventListener('rail', e => e.detail ? stopScroll() : startScroll());
 
 // Numbers count up as they scroll into view
 const nums = $$('[data-n]');
