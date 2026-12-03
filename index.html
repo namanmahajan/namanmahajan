@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naman Mahajan — Packaging &amp; Graphic Designer</title>
+<meta name="description" content="Naman Mahajan designs cartons, labels and leaflets that are ready to print. Graphic designer in Dewas, India.">
+<meta name="theme-color" content="#0a0a0a">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:16px;-webkit-font-smoothing:antialiased}
+@media (max-width:1920px){html{font-size:.833333vw}}
+@media (max-width:1440px){html{font-size:1.111111vw}}
+@media (max-width:1024px){html{font-size:1.5625vw}}
+@media (max-width:640px){html{font-size:4.444444vw}}
+:root{--ink:#0a0a0a;--fg:#111;--muted:#8d8d8d;--line:#e6e5e2;--surface:#f1f0ee;--accent:#b15f2c;--from:#cf8047;--to:#97501f;
+--spring:cubic-bezier(.16,1,.3,1);--snap:cubic-bezier(.2,.8,.2,1.15)}
+body{background:#fff;color:var(--fg);font-family:'Onest',sans-serif;overflow-x:hidden;line-height:1.5}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer;text-align:inherit}
+ul{list-style:none}img{display:block}svg{width:1em;height:1em;display:block;flex:none}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.skip{position:fixed;left:1rem;top:-5rem;z-index:60;border-radius:.875rem;background:var(--ink);padding:.5rem 1rem;font-size:.875rem;color:#fff}.skip:focus{top:1rem}
+.shell{max-width:88rem;margin-inline:auto;padding-inline:1.25rem}
+h1,h2{font-weight:600;letter-spacing:-.02em;line-height:1.1}
+h3{font-weight:500;letter-spacing:-.01em;line-height:1.25}
+
+/* reveals */
+.js [data-r]{opacity:0;transform:translateY(var(--y,1rem)) scale(var(--s,1));transition:opacity .8s var(--spring) var(--d,0ms),transform .8s var(--spring) var(--d,0ms)}
+.js [data-r].in{opacity:1;transform:none}
+.ln{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}.ln>span{display:block}
+.js .lines .ln>span{opacity:0;transform:translateY(100%);transition:opacity .9s cubic-bezier(.215,.61,.355,1),transform .9s cubic-bezier(.215,.61,.355,1);transition-delay:var(--d,120ms)}
+.js .lines.in .ln>span{opacity:1;transform:none}
+.w{display:inline-block}
+.js .words .w{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.165,.84,.44,1),transform .7s cubic-bezier(.165,.84,.44,1)}
+.js .words.in .w{opacity:1;transform:none}
+
+/* shared */
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.875rem;font-weight:500;color:rgba(17,17,17,.7)}
+.eyebrow::before{content:"";width:.375rem;height:.375rem;border-radius:9px;background:rgba(17,17,17,.5)}
+.eyebrow.light{color:rgba(255,255,255,.7)}.eyebrow.light::before{background:rgba(255,255,255,.6)}
+.pill{display:inline-flex;align-items:center;gap:.75rem;border-radius:9999px;font-size:.875rem;font-weight:500;padding:.875rem 1.75rem;transition:transform .35s var(--snap);white-space:nowrap}
+.pill.arrow{padding:.375rem .375rem .375rem 1.5rem}
+.pill i{width:2.25rem;height:2.25rem;display:grid;place-items:center;border-radius:99px;font-size:1rem;background:var(--ink);color:#fff}
+.pill i svg{transition:transform .35s var(--snap)}
+.pill.dark{background:var(--ink);color:#fff}.pill.dark i{background:#fff;color:var(--ink)}
+.pill.lite{background:var(--surface);color:var(--fg)}.pill.outline{border:1px solid rgba(17,17,17,.22)}
+.brand{display:flex;align-items:center;gap:.5rem;font-size:1.125rem;font-weight:600;letter-spacing:-.01em;transition:transform .35s var(--snap)}
+.brand svg{font-size:1.25rem;color:var(--accent)}
+
+/* loader */
+.loader{display:none}
+.js .loader{position:fixed;inset:0;z-index:120;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;background:var(--ink);color:#fff;border-radius:0 0 2rem 2rem;transition:transform .7s cubic-bezier(.22,1,.36,1)}
+.loader.out{transform:translateY(-100%)}
+.loader .c{display:flex;flex-direction:column;align-items:center;gap:1.25rem;text-align:center;transition:.45s}.loader.out .c{opacity:0;transform:translateY(-12px)}
+.loader .b{display:flex;align-items:center;gap:.6rem;font-weight:600;font-size:1.5rem}.loader .b svg{font-size:1.875rem;color:var(--from)}
+.loader p{max-width:26ch;font-size:.875rem;color:rgba(255,255,255,.6)}
+.prog{width:min(22rem,72vw)}.track{height:1px;background:rgba(255,255,255,.15)}.track div{height:100%;width:0;background:var(--from)}
+.prog .t{display:flex;justify-content:space-between;margin-top:.75rem;font-size:.75rem;font-weight:500;text-transform:uppercase;letter-spacing:.05em;color:rgba(255,255,255,.55)}
+.prog b{font-weight:500;font-variant-numeric:tabular-nums;color:rgba(255,255,255,.8)}
+
+/* header */
+header{position:absolute;inset-inline:0;top:0;z-index:50}
+header .shell{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding-block:1.25rem}
+header nav{display:none}
+header nav ul{display:flex;gap:2rem;font-size:.875rem;font-weight:500}
+header nav button{opacity:.8;transition:.35s var(--snap)}
+.right{display:flex;gap:.75rem}
+.chip{border:1px solid rgba(230,229,226,.8);background:rgba(255,255,255,.4);backdrop-filter:blur(4px);border-radius:.875rem;font-size:.75rem}
+.clock{display:none;align-items:center;gap:.75rem;padding:.5rem .75rem;color:rgba(17,17,17,.65)}
+.clock b{font-weight:500;color:#111;font-variant-numeric:tabular-nums}
+.menu{display:flex;align-items:center;gap:.5rem;padding:.7rem 1rem;font-weight:500;text-transform:uppercase;letter-spacing:.05em;transition:background .3s}.menu:hover{background:rgba(255,255,255,.7)}.menu svg{font-size:.875rem}
+
+/* hero */
+#home{position:relative;isolation:isolate;overflow:hidden;border-radius:0 0 2rem 2rem;background:#c9c9c9}
+.liquid{position:absolute;inset:auto 0 0;height:30rem;z-index:0}
+.liquid img,.liquid canvas{position:absolute;inset:0;width:100%;height:100%}
+.liquid img{object-fit:cover;object-position:58% 100%}.liquid canvas{pointer-events:none}
+#home{background:linear-gradient(#ecebe9 0 calc(100% - 30rem),#c9c9c9)}
+.vig{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(to bottom,rgba(255,255,255,.35),transparent,rgba(255,255,255,.35))}
+.wm{position:absolute;inset-inline:0;text-align:center;pointer-events:none;user-select:none;font-weight:700;line-height:1;font-size:min(13rem,24vw);white-space:nowrap}
+#home .wm{bottom:7rem;z-index:1;color:rgba(255,255,255,.4)}
+.grid{position:relative;z-index:20;display:flex;flex-direction:column;gap:2rem;padding-top:7rem;padding-bottom:29rem}
+.hl{display:flex;flex-direction:column;align-items:flex-start;gap:1.75rem}
+h1{max-width:18ch;font-size:2.25rem;line-height:1}
+.rate{display:flex;align-items:center;gap:.75rem;font-size:.875rem;font-weight:500;color:rgba(17,17,17,.75)}.rate svg{color:var(--accent);font-size:1.1rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem}
+.hr{display:flex;flex-direction:column;align-items:flex-start;gap:2rem}
+.card{width:100%;max-width:24rem;border-radius:1.25rem;background:rgba(255,255,255,.7);padding:.5rem;box-shadow:0 1px 3px rgba(0,0,0,.1),0 0 0 1px rgba(230,229,226,.7);backdrop-filter:blur(12px);display:flex;gap:.5rem}
+.tile{width:6rem;aspect-ratio:1;display:grid;place-items:center;border-radius:.875rem;background:var(--ink);font-size:2.4rem;color:var(--from)}
+.pane{flex:1;min-width:0;border-radius:.875rem;background:rgba(241,240,238,.7);padding:.75rem;display:flex;flex-direction:column;justify-content:space-between}
+.slot{min-height:3.25rem;transition:opacity .16s,transform .16s}
+.slot small{display:block;font-size:.7rem;font-weight:500;color:rgba(17,17,17,.6)}.slot strong{display:block;font-size:.875rem;font-weight:500;line-height:1.35}
+.ctl{display:flex;align-items:center;justify-content:space-between}.dots{display:flex;gap:.25rem}
+.dots i{height:.25rem;width:.375rem;border-radius:9px;background:rgba(17,17,17,.2);transition:.3s}.dots i.on{width:1rem;background:rgba(17,17,17,.7)}
+.ctl button{width:1.75rem;height:1.75rem;display:inline-grid;place-items:center;border-radius:99px;background:#fff;box-shadow:0 0 0 1px var(--line);font-size:.8rem;margin-left:.25rem}
+.ctl .prev svg{transform:rotate(180deg)}
+.worked{width:100%;max-width:24rem}.worked p{margin-bottom:.75rem;font-size:.75rem;font-weight:500;color:rgba(17,17,17,.65)}
+.worked ul{display:grid;grid-template-columns:1fr 1fr;gap:.75rem 1rem;font-size:.8rem}
+.worked li{display:flex;align-items:center;gap:.375rem;color:rgba(17,17,17,.8);transition:transform .35s var(--snap)}.worked svg{font-size:.875rem;opacity:.5}
+.bar{position:relative;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:.75rem;border-top:1px solid rgba(17,17,17,.15);padding-block:1.25rem;font-size:.75rem;font-weight:500;color:rgba(17,17,17,.8)}
+.bar .mid{display:none}
+
+/* about */
+#about .shell{display:grid;gap:3rem;align-items:center;padding-block:5rem}
+.globe{position:relative;min-height:19rem;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start}
+.globe>svg{position:absolute;left:-1rem;top:50%;transform:translateY(-50%);font-size:12rem;color:#ebeae8}
+.globe .n{display:flex;align-items:center;gap:.75rem;font-size:.875rem;color:rgba(17,17,17,.7)}.globe .n svg{font-size:1.5rem;color:#111}.globe .n span{max-width:15rem}
+#about h2{font-size:1.5rem;font-weight:500;line-height:1.35;letter-spacing:-.01em}#about em{font-style:normal;color:#767676}
+.say{display:flex;flex-direction:column;gap:2.5rem}
+.find{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.5rem;border-top:1px solid var(--line);padding-top:1.5rem}
+.find p{font-size:.875rem;color:rgba(17,17,17,.6);margin-bottom:.75rem}.soc{display:flex;gap:.5rem}
+.soc a{width:2.5rem;height:2.5rem;display:grid;place-items:center;border-radius:99px;background:var(--surface)}.soc a:first-child{background:var(--accent);color:#fff}.be{font-weight:700;font-size:.9rem}.soc svg{transition:transform .35s var(--snap)}
+
+/* band */
+.band{display:flex;flex-direction:column;gap:.75rem;padding-block:2.5rem}.band li{flex:1}
+.band div{display:grid;place-items:center;height:6rem;border-radius:9999px;font-size:1.875rem;font-weight:500;background:var(--surface);transition:transform .4s var(--snap)}
+.band .a{background:linear-gradient(to bottom right,var(--from),var(--to));color:#fff}.band .k{background:var(--ink);color:#fff;font-size:2.25rem}.band .g{background:rgba(241,240,238,.6);color:rgba(17,17,17,.45)}
+
+/* experience + work */
+.sec{padding-block:2.5rem 5rem}.ctr{text-align:center}.ctr .eyebrow{border:1px solid var(--line);border-radius:99px;padding:.375rem 1rem}
+.ctr h2{font-size:2.25rem;margin:1.25rem 0 3rem}
+.cards{display:grid;gap:1.5rem}
+article{position:relative;min-height:27rem;overflow:hidden;border-radius:2rem;background:var(--ink);padding:1.5rem;color:#fff;transition:transform .45s var(--snap);display:flex;flex-direction:column;justify-content:space-between}
+.meta{display:flex;justify-content:space-between;align-items:flex-start;font-size:.8rem;color:rgba(255,255,255,.65)}
+.meta i{width:2.75rem;height:2.75rem;display:grid;place-items:center;border-radius:99px;background:rgba(255,255,255,.1);box-shadow:0 0 0 1px rgba(255,255,255,.15);font-size:1.3rem;color:#fff;transition:transform .4s var(--snap)}
+.pic{display:grid;place-items:center;flex:1;font-size:6.5rem;color:var(--from)}
+article h3{font-size:1.5rem}article p{margin-top:.5rem;max-width:30rem;font-size:.875rem;color:rgba(255,255,255,.65)}
+.tags{margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:.5rem}.tags span{border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:.4rem 1rem;font-size:.8rem}
+#work h2{margin-bottom:2rem}.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-bottom:2.5rem}.filters button{border:1px solid #cfcdc8;border-radius:99px;padding:.6rem 1.15rem;font-size:.875rem;font-weight:500;transition:.3s}.filters button:hover{border-color:#111}.filters [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}figcaption span{display:block;font-size:.8rem;font-weight:400;color:rgba(17,17,17,.65)}
+#gallery{columns:1;column-gap:1.5rem}figure{break-inside:avoid;margin-bottom:1.5rem}figure img{width:100%;height:auto;border-radius:1.25rem;background:var(--surface)}figcaption{padding:.75rem .25rem 0;font-size:.95rem;font-weight:500}
+
+/* services */
+#services .shell{padding-block:5rem}#services h2{margin:1.25rem 0 3rem;max-width:16ch;font-size:2.25rem}
+#services li+li{border-top:1px solid var(--line)}
+.row{width:100%;display:flex;align-items:center;gap:1rem;border-radius:1.25rem;padding:1.5rem .5rem;transition:.45s var(--spring)}
+.row small{width:1.75rem;font-size:.875rem;font-weight:500;color:rgba(17,17,17,.6)}.row strong{flex:1;font-size:1.35rem;font-weight:500;letter-spacing:-.01em;line-height:1.2}
+.row span{display:none;max-width:20rem;font-size:.875rem;color:rgba(17,17,17,.65)}
+.row i{width:2.5rem;height:2.5rem;display:grid;place-items:center;border-radius:99px;background:var(--ink);color:#fff;transition:transform .35s var(--snap)}
+
+/* numbers */
+.panel{border-radius:2rem;background:var(--ink);padding:3rem 1.5rem;color:#fff}.panel h2{margin-top:1rem;max-width:20ch;font-size:1.875rem;font-weight:500}
+.panel ul{margin-top:3.5rem;display:grid;grid-template-columns:1fr 1fr;gap:3rem 2rem}.panel li>b{display:block;font-size:3rem;font-weight:600;letter-spacing:-.02em;line-height:1;font-variant-numeric:tabular-nums}
+.panel li>span{display:block;margin-top:.75rem;font-size:.875rem;color:rgba(255,255,255,.65)}
+
+/* footer */
+footer{position:relative;overflow:hidden;border-radius:2rem 2rem 0 0;background:var(--ink);color:#fff}
+footer .shell{position:relative;z-index:10;padding-block:5rem 2.5rem}
+.go{display:flex;flex-direction:column;align-items:flex-start;gap:2rem;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:4rem}.go h2{font-size:2.25rem}
+.cols{display:grid;gap:3rem;padding-block:4rem}.cols p{margin-top:1rem;max-width:20rem;font-size:.875rem;color:rgba(255,255,255,.65)}.cols .brand svg{color:var(--from)}
+.cols h3{font-size:.8rem;color:rgba(255,255,255,.55);margin-bottom:1rem}.cols li{margin-bottom:.6rem;font-size:.875rem}
+.lk{display:inline-block;opacity:.75;transition:.35s var(--snap);overflow-wrap:anywhere}
+.legal{border-top:1px solid rgba(255,255,255,.1);padding-top:2rem;font-size:.75rem;color:rgba(255,255,255,.6)}
+footer .wm{bottom:-1.5rem;color:rgba(255,255,255,.05)}
+
+/* overlays */
+.nav{position:fixed;inset:0;z-index:115;display:flex;flex-direction:column;background:var(--ink);color:#fff;transition:opacity .4s,visibility .4s}
+.modal{position:fixed;inset:0;z-index:110;display:flex;align-items:flex-end;justify-content:center;padding:1rem;background:rgba(17,17,17,.3);backdrop-filter:blur(16px);transition:opacity .35s,visibility .35s}
+.nav:not(.open),.modal:not(.open){opacity:0;visibility:hidden}
+.nav .top{width:100%;display:flex;align-items:center;justify-content:space-between;padding-block:1.25rem}.nav .brand svg{color:var(--from)}
+.x{display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(255,255,255,.15);border-radius:.875rem;padding:.6rem 1rem;font-size:.75rem;font-weight:500;text-transform:uppercase;letter-spacing:.05em;color:rgba(255,255,255,.8)}.x:hover{border-color:rgba(255,255,255,.4);color:#fff}
+.nav .mid{width:100%;flex:1;display:flex;flex-direction:column;justify-content:center}
+.nav li button{width:100%;display:flex;align-items:baseline;gap:1rem;padding-block:.5rem;font-size:2.25rem;font-weight:600;letter-spacing:-.02em;line-height:1.2;color:rgba(255,255,255,.7);opacity:0;transform:translateY(1rem);transition:opacity .5s ease-out,transform .5s ease-out,color .3s;transition-delay:var(--d),var(--d),0s}
+.nav.open li button{opacity:1;transform:none}.nav li button:hover{color:#fff}.nav small{font-size:1rem;font-weight:400;color:rgba(255,255,255,.5)}.nav li button:hover small{color:var(--from)}
+.nav .bot{width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem;border-top:1px solid rgba(255,255,255,.1);padding-block:1.5rem;font-size:.8rem;color:rgba(255,255,255,.65)}
+.box{position:relative;width:100%;max-width:32rem;max-height:100%;overflow:auto;border-radius:2rem;background:#fff;padding:1.5rem;box-shadow:0 25px 50px -12px rgba(0,0,0,.25);transform:translateY(28px);transition:transform .5s var(--spring)}.modal.open .box{transform:none}
+.box .cl{position:absolute;right:1rem;top:1rem;width:2.25rem;height:2.25rem;display:grid;place-items:center;border-radius:99px;background:var(--surface);font-size:.8rem}
+.box h2{font-size:1.5rem;letter-spacing:-.01em;margin:.4rem 2.5rem 1.5rem 0}.box .eyebrow::before{background:var(--accent)}
+form{display:flex;flex-direction:column;gap:1rem}label{font-size:.8rem;font-weight:500;color:rgba(17,17,17,.65)}
+input,textarea{display:block;width:100%;margin-top:.35rem;border:1px solid #cfcdc8;background:rgba(241,240,238,.5);border-radius:.875rem;padding:.75rem 1rem;font:400 1rem 'Onest',sans-serif;color:#111;resize:none}
+input:focus,textarea:focus{border-color:rgba(17,17,17,.5);background:#fff}
+.send{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:.5rem;font-size:.75rem;color:rgba(17,17,17,.6)}
+.done{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1rem;padding-block:2rem}.done h2{margin:0}.done p{max-width:34ch;font-size:.875rem;color:rgba(17,17,17,.7)}.done a{text-decoration:underline}
+.done>i{width:3.5rem;height:3.5rem;display:grid;place-items:center;border-radius:99px;background:var(--ink);color:var(--from);font-size:1.6rem}
+
+@media (hover:hover){
+.pill:hover,.brand:hover{transform:scale(1.04)}.pill:hover i svg{transform:translate(2px,-2px)}
+header nav button:hover{transform:translateY(-2px);opacity:1}.worked li:hover{transform:translateY(-2px)}.soc a:hover svg{transform:scale(1.18)}
+.band div:hover{transform:scale(1.03)}article:hover{transform:translateY(-8px) scale(1.012)}article:hover .meta i{transform:rotate(45deg) scale(1.08)}
+.row:hover{background:var(--surface);padding-inline:2rem 1.25rem}.row:hover i{transform:translateX(5px)}.lk:hover{transform:translateX(4px);opacity:1}}
+@media (min-width:640px){.shell{padding-inline:2rem}header .shell{padding-block:1.5rem}h1,.ctr h2,#services h2,.go h2{font-size:3rem}#about h2{font-size:1.875rem}.globe>svg{font-size:16rem}
+.band{flex-direction:row;gap:1rem}.band div{height:10rem;font-size:2.25rem}.band .k{font-size:3rem}.bar .mid{display:block}
+article{min-height:30rem;padding:2rem}article h3{font-size:1.875rem}.row{padding:2rem 1.5rem;gap:1.5rem}.row small{width:2.5rem}.row strong{font-size:1.875rem}.row i{width:3rem;height:3rem}
+.panel{padding:4rem 2rem}.panel li>b{font-size:3.75rem}.nav li button{font-size:3.5rem}.modal{align-items:center}.box{padding:2rem}.box h2{font-size:1.875rem}#gallery{columns:2}}
+@media (min-width:640px) and (max-width:1023px){.globe{min-height:23rem}}
+@media (min-width:768px){.clock{display:flex}h1,.go h2{font-size:3.75rem}.cards,.cols{grid-template-columns:1fr 1fr}.row strong{font-size:2.25rem}.panel{padding-inline:4rem}.panel h2{font-size:2.25rem}.panel li>b{font-size:4.5rem}}
+@media (min-width:1024px){header nav{display:block}.wm{font-size:13rem}
+#home{background:#c9c9c9}.liquid{inset:0;height:auto}
+.grid{display:grid;min-height:100vh;min-height:100lvh;grid-template-columns:repeat(12,1fr);gap:2.5rem;padding-block:9rem 7rem}.hl{grid-column:span 7}.hr{grid-column:span 5;align-items:flex-end}.card,.worked{width:19rem}
+#about .shell{grid-template-columns:1fr 1fr;padding-block:7rem}.globe{min-height:27rem}.globe>svg{left:-1.5rem;font-size:20rem}
+.sec{padding-bottom:7rem}#services .shell{padding-block:7rem}.row span{display:block}.panel ul{grid-template-columns:repeat(4,1fr)}
+.go{flex-direction:row;align-items:flex-end;justify-content:space-between}.cols{grid-template-columns:1.4fr 1fr 1fr 1.2fr}#gallery{columns:3}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg hidden aria-hidden="true">
+<symbol id="mark" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3.5"><circle cx="24" cy="24" r="12"/><path d="M24 3v42M3 24h42"/></g></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="rt" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9.25"/><path d="M12 2.75c2.6 2.3 4 5.8 4 9.25s-1.4 6.95-4 9.25c-2.6-2.3-4-5.8-4-9.25s1.4-6.95 4-9.25zM2.75 12h18.5"/></g></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><path d="M3 5.5h18v13H3zM3.5 6.5 12 13l8.500-6.500" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/></symbol>
+<symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+
+<symbol id="p-box" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" viewBox="0 0 64 64"><path d="M8 20 34 10l22 9v27L32 56 8 47zM8 20l24 9 24-10M32 29v27M14 33l9 3.500"/></symbol>
+<symbol id="p-med" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" viewBox="0 0 64 64"><path d="M22 6h20v9H22zM25 15v5q-9 3-9 11v23q0 4 4 4h24q4 0 4-4V31q0-8-9-11v-5M16 33h32v16H16M22 39h12M22 44h7M42 38v7M38 38v7"/></symbol>
+<symbol id="p-anim" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" viewBox="0 0 64 64"><path d="M8 50C30 50 30 14 56 14M8 50h20M36 14h20M5 47h6v6H5zM53 11h6v6h-6z"/><circle cx="31" cy="50" r="3"/><circle cx="33" cy="14" r="3"/></symbol>
+<symbol id="p-ui" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" viewBox="0 0 64 64"><path d="M19 5h26q4 0 4 4v46q0 4-4 4H19q-4 0-4-4V9q0-4 4-4zM21 13h22v16H21zM21 36h22M21 41h14M21 48h10v5H21z"/></symbol>
+</svg>
+
+<div class="loader" id="loader" aria-hidden="true">
+<div class="c"><div class="b"><svg><use href="#mark"/></svg>Naman Mahajan</div><p>Cartons, labels and leaflets, ready to print.</p></div>
+<div class="prog"><div class="track"><div id="fill"></div></div><div class="t"><span>Loading</span><b id="num">000</b></div></div>
+</div>
+
+<div id="page">
+<a class="skip" href="#main">Skip to content</a>
+<header data-r data-gate style="--y:-14px;--d:150ms"><div class="shell">
+<button class="brand" data-to="home"><svg><use href="#mark"/></svg>Naman Mahajan</button>
+<nav aria-label="Main"><ul><li><button data-to="home">Home</button></li><li><button data-to="work">Work</button></li><li><button data-to="experience">Experience</button></li><li><button data-to="services">Services</button></li><li><button data-to="about">About</button></li><li><button data-ask>Contact</button></li></ul></nav>
+<div class="right"><div class="chip clock"><span>Dewas time</span><b class="time"></b><span id="date"></span></div>
+<button class="chip menu" id="openNav" aria-haspopup="dialog"><svg><use href="#bars"/></svg>Menu</button></div>
+</div></header>
+
+<main id="main">
+<section id="home">
+<div class="liquid" id="liquid"><img src="assets/hero-photo.jpg" alt="Naman Mahajan" fetchpriority="high"><canvas aria-hidden="true"></canvas></div>
+<div class="vig"></div><div class="wm" aria-hidden="true">NAMAN</div>
+<div class="shell grid">
+<div class="hl">
+<div data-r data-gate style="--y:10px;--d:200ms"><span class="eyebrow">Packaging &amp; graphic designer</span></div>
+<h1 class="lines" data-gate><span class="ln" style="--d:250ms"><span>Cartons, labels</span></span><span class="ln" style="--d:370ms"><span>and leaflets,</span></span><span class="ln" style="--d:490ms"><span>ready to print</span></span></h1>
+<div class="rate" data-r data-gate style="--d:650ms"><svg><use href="#mark"/></svg>Eight years of design experience</div>
+<div class="cta" data-r data-gate style="--d:750ms"><button class="pill dark arrow" data-ask>Let’s talk<i><svg><use href="#up"/></svg></i></button><button class="pill outline" data-to="work">View my work</button></div>
+</div>
+<div class="hr">
+<div class="card" data-r data-gate style="--s:.96;--d:400ms"><div class="tile"><svg id="cIcon"><use href="#p-box"/></svg></div>
+<div class="pane"><div class="slot" id="slot" aria-live="polite"><small>Cartons</small><strong>From flat dieline to finished box</strong></div>
+<div class="ctl"><div class="dots" id="dots"><i class="on"></i><i></i><i></i></div><div><button class="prev" aria-label="Previous"><svg><use href="#rt"/></svg></button><button class="next" aria-label="Next"><svg><use href="#rt"/></svg></button></div></div></div></div>
+<div class="worked" data-r data-gate style="--y:14px;--d:550ms"><p>Where I’ve worked</p><ul><li><svg><use href="#dot"/></svg>Schneider Electric</li><li><svg><use href="#dot"/></svg>Sun Pharma</li><li><svg><use href="#dot"/></svg>Arena Animation</li><li><svg><use href="#dot"/></svg>Atlas Infotech</li></ul></div>
+</div></div>
+<div class="shell bar" data-r data-gate style="--y:0;--d:900ms"><span>Dewas, India</span><span class="mid">Move your cursor over the photo</span><span>Scroll to explore ↓</span></div>
+</section>
+
+<section id="about"><div class="shell">
+<div class="globe"><svg aria-hidden="true"><use href="#globe"/></svg><span class="eyebrow">About me</span><div class="n" data-r><svg><use href="#globe"/></svg><span>Packaging artwork for markets around the world.</span></div></div>
+<div class="say"><h2 class="words">I design packaging that follows each country’s rules, <em>and I take every project from first concept to finished, print-ready artwork.</em></h2>
+<div class="find" data-r style="--d:200ms"><div><p>Find me online</p><div class="soc"><a href="mailto:namanmahajan44@gmail.com" aria-label="Email"><svg><use href="#mail"/></svg></a><a class="be" href="https://www.behance.net/namanmahajandesigner" aria-label="Behance">Be</a><a href="https://github.com/namanmahajan" aria-label="GitHub"><svg><use href="#gh"/></svg></a></div></div><button class="pill outline" data-ask>Contact me</button></div></div>
+</div></section>
+
+<section aria-label="From dieline to shelf"><ul class="shell band">
+<li data-r style="--y:28px"><div>From</div></li><li data-r style="--y:28px;--d:120ms"><div class="a">Dieline</div></li><li data-r style="--y:28px;--d:240ms"><div class="k"><svg role="img" aria-label="to"><use href="#rt"/></svg></div></li><li data-r style="--y:28px;--d:360ms"><div class="g">Shelf</div></li></ul></section>
+
+<section id="work"><div class="shell sec"><div class="ctr"><span class="eyebrow">Portfolio</span><h2>Selected work</h2></div><div class="filters" role="group" aria-label="Show work by category"><button aria-pressed="true">All</button><button aria-pressed="false">Packaging</button><button aria-pressed="false">FMCG</button><button aria-pressed="false">Pharmaceutical</button><button aria-pressed="false">Brochures</button><button aria-pressed="false">Banners</button><button aria-pressed="false">Branding</button></div><div id="gallery">
+<figure data-c="Pharmaceutical"><a href="work/medicine-bottle-and-carton.jpg"><img src="work/medicine-bottle-and-carton.jpg" width="1400" height="1050" loading="lazy" alt="Medicine bottle and carton"></a><figcaption>Medicine bottle and carton<span>Pharmaceutical</span></figcaption></figure>
+<figure data-c="FMCG"><a href="work/soap-and-shampoo-bottles.jpg"><img src="work/soap-and-shampoo-bottles.jpg" width="1400" height="1050" loading="lazy" alt="Soap and shampoo bottles"></a><figcaption>Soap and shampoo bottles<span>FMCG</span></figcaption></figure>
+<figure data-c="Packaging"><a href="work/product-boxes.jpg"><img src="work/product-boxes.jpg" width="1400" height="933" loading="lazy" alt="Product boxes"></a><figcaption>Product boxes<span>Packaging</span></figcaption></figure>
+<figure data-c="Pharmaceutical"><a href="work/concept-vitamin-carton.svg"><img src="work/concept-vitamin-carton.svg" width="1200" height="900" loading="lazy" alt="Vitamin C carton and blister"></a><figcaption>Vitamin C carton and blister<span>Pharmaceutical concept</span></figcaption></figure>
+<figure data-c="FMCG"><a href="work/coffee-can.jpg"><img src="work/coffee-can.jpg" width="1400" height="933" loading="lazy" alt="Coffee can"></a><figcaption>Coffee can<span>FMCG</span></figcaption></figure>
+<figure data-c="Banners"><a href="work/concept-roll-up-banners.svg"><img src="work/concept-roll-up-banners.svg" width="1080" height="1220" loading="lazy" alt="Roll-up banners"></a><figcaption>Roll-up banners<span>Banners concept</span></figcaption></figure>
+<figure data-c="Brochures"><a href="work/kuka-cares-brochure.jpg"><img src="work/kuka-cares-brochure.jpg" width="1400" height="933" loading="lazy" alt="Kuka Cares brochure"></a><figcaption>Kuka Cares brochure<span>Brochures</span></figcaption></figure>
+<figure data-c="FMCG"><a href="work/concept-juice-cartons.svg"><img src="work/concept-juice-cartons.svg" width="1200" height="900" loading="lazy" alt="Juice cartons"></a><figcaption>Juice cartons<span>FMCG concept</span></figcaption></figure>
+<figure data-c="Packaging"><a href="work/coffee-mug-and-box.jpg"><img src="work/coffee-mug-and-box.jpg" width="1400" height="713" loading="lazy" alt="Coffee mug and box"></a><figcaption>Coffee mug and box<span>Packaging</span></figcaption></figure>
+<figure data-c="Pharmaceutical"><a href="work/concept-carton-artwork-proof.svg"><img src="work/concept-carton-artwork-proof.svg" width="1200" height="880" loading="lazy" alt="Carton artwork proof"></a><figcaption>Carton artwork proof<span>Pharmaceutical concept</span></figcaption></figure>
+<figure data-c="Packaging"><a href="work/concept-led-bulb-box.svg"><img src="work/concept-led-bulb-box.svg" width="1200" height="900" loading="lazy" alt="LED bulb box"></a><figcaption>LED bulb box<span>Packaging concept</span></figcaption></figure>
+<figure data-c="Brochures"><a href="work/rehabilitation-clinic-brochure.jpg"><img src="work/rehabilitation-clinic-brochure.jpg" width="1400" height="1050" loading="lazy" alt="Rehabilitation clinic brochure"></a><figcaption>Rehabilitation clinic brochure<span>Brochures</span></figcaption></figure>
+<figure data-c="FMCG"><a href="work/concept-chai-pouches.svg"><img src="work/concept-chai-pouches.svg" width="1200" height="900" loading="lazy" alt="Chai pouches"></a><figcaption>Chai pouches<span>FMCG concept</span></figcaption></figure>
+<figure data-c="Banners"><a href="work/concept-mango-billboard.svg"><img src="work/concept-mango-billboard.svg" width="1200" height="800" loading="lazy" alt="Mango juice billboard"></a><figcaption>Mango juice billboard<span>Banners concept</span></figcaption></figure>
+<figure data-c="Packaging"><a href="work/sticker-roll.jpg"><img src="work/sticker-roll.jpg" width="1400" height="788" loading="lazy" alt="Sticker roll"></a><figcaption>Sticker roll<span>Packaging</span></figcaption></figure>
+<figure data-c="Brochures"><a href="work/concept-travel-brochure.svg"><img src="work/concept-travel-brochure.svg" width="1200" height="900" loading="lazy" alt="Mandu travel brochure"></a><figcaption>Mandu travel brochure<span>Brochures concept</span></figcaption></figure>
+<figure data-c="Packaging"><a href="work/t-shirt-gift-box.jpg"><img src="work/t-shirt-gift-box.jpg" width="1400" height="1120" loading="lazy" alt="T-shirt gift box"></a><figcaption>T-shirt gift box<span>Packaging</span></figcaption></figure>
+<figure data-c="Brochures"><a href="work/dance-programme.jpg"><img src="work/dance-programme.jpg" width="1400" height="1050" loading="lazy" alt="Dance programme"></a><figcaption>Dance programme<span>Brochures</span></figcaption></figure>
+<figure data-c="Branding"><a href="work/studio-id-card.jpg"><img src="work/studio-id-card.jpg" width="1200" height="721" loading="lazy" alt="Studio ID card"></a><figcaption>Studio ID card<span>Branding</span></figcaption></figure>
+<figure data-c="Branding"><a href="work/id-card-design.jpg"><img src="work/id-card-design.jpg" width="1400" height="1400" loading="lazy" alt="ID card design"></a><figcaption>ID card design<span>Branding</span></figcaption></figure>
+<figure data-c="Branding"><a href="work/t-shirt-design.jpg"><img src="work/t-shirt-design.jpg" width="1400" height="934" loading="lazy" alt="T-shirt design"></a><figcaption>T-shirt design<span>Branding</span></figcaption></figure>
+</div></div></section>
+
+<section id="experience"><div class="shell sec"><div class="ctr"><span class="eyebrow">Experience</span><h2 class="lines"><span class="ln"><span>Where I’ve worked</span></span></h2></div>
+<ul class="cards">
+<li data-r style="--y:48px"><article><div class="meta"><span>Jun 2022 – now</span><i><svg><use href="#mark"/></svg></i></div><div class="pic"><svg><use href="#p-box"/></svg></div><div><h3>Schneider Electric</h3><p>Manager, artwork packaging designer. I create and update artwork for global markets and look after the artwork library.</p><div class="tags"><span>Packaging</span><span>Artwork</span></div></div></article></li>
+<li data-r style="--y:48px;--d:90ms"><article><div class="meta"><span>Aug 2019 – May 2022</span><i><svg><use href="#mark"/></svg></i></div><div class="pic"><svg><use href="#p-med"/></svg></div><div><h3>Sun Pharmaceutical</h3><p>Graphic designer. I designed and updated pharmaceutical artwork to follow each country’s regulations.</p><div class="tags"><span>Pharma</span><span>Compliance</span></div></div></article></li>
+<li data-r style="--y:48px"><article><div class="meta"><span>2017 – 2019</span><i><svg><use href="#mark"/></svg></i></div><div class="pic"><svg><use href="#p-anim"/></svg></div><div><h3>Arena Animation</h3><p>Junior faculty. I taught students design, animation, and audio and video editing.</p><div class="tags"><span>Teaching</span><span>Animation</span></div></div></article></li>
+<li data-r style="--y:48px;--d:90ms"><article><div class="meta"><span>2016 – 2017</span><i><svg><use href="#mark"/></svg></i></div><div class="pic"><svg><use href="#p-ui"/></svg></div><div><h3>Atlas Infotech</h3><p>UI/UX and branding designer. I designed mobile apps and websites to match each client’s brand.</p><div class="tags"><span>UI/UX</span><span>Branding</span></div></div></article></li>
+</ul></div></section>
+
+<section id="services"><div class="shell"><span class="eyebrow">Services</span><h2 class="lines"><span class="ln"><span>What I do best</span></span></h2><ul>
+<li data-r style="--y:24px"><button class="row" data-ask><small>01</small><strong>Packaging artwork</strong><span>Cartons, labels and leaflets, ready for print.</span><i><svg><use href="#up"/></svg></i></button></li>
+<li data-r style="--y:24px;--d:80ms"><button class="row" data-ask><small>02</small><strong>Pharma labelling</strong><span>Artwork that follows each country’s regulations.</span><i><svg><use href="#up"/></svg></i></button></li>
+<li data-r style="--y:24px;--d:160ms"><button class="row" data-ask><small>03</small><strong>Branding and UI/UX</strong><span>App and website designs that match your brand.</span><i><svg><use href="#up"/></svg></i></button></li>
+<li data-r style="--y:24px;--d:240ms"><button class="row" data-ask><small>04</small><strong>Motion and 3D</strong><span>Animation, video editing and 3D models.</span><i><svg><use href="#up"/></svg></i></button></li>
+</ul></div></section>
+
+<section><div class="shell" style="padding-bottom:5rem"><div class="panel" data-r style="--y:40px;--s:.99"><span class="eyebrow light">By the numbers</span><h2 class="lines"><span class="ln"><span>My career so far</span></span></h2>
+<ul><li><b data-n="8">8</b><span>Years of experience</span></li><li><b data-n="4">4</b><span>Companies</span></li><li><b data-n="13">13</b><span>Design tools</span></li><li><b data-n="3">3</b><span>Years of multimedia training</span></li></ul></div></div></section>
+</main>
+
+<footer><div class="shell">
+<div class="go"><h2 class="lines"><span class="ln"><span>Need packaging</span></span><span class="ln" style="--d:220ms"><span>artwork?</span></span></h2><button class="pill lite arrow" data-ask>Start a project<i><svg><use href="#up"/></svg></i></button></div>
+<div class="cols"><div><div class="brand"><svg><use href="#mark"/></svg>Naman Mahajan</div><p>Packaging and graphic designer in Dewas, India.</p></div>
+<div><h3>Packaging tools</h3><ul><li>Illustrator</li><li>CorelDRAW</li><li>ArtiosCAD</li><li>PTC Creo</li></ul></div>
+<div><h3>Creative tools</h3><ul><li>Photoshop, Lightroom</li><li>Premiere Pro, After Effects</li><li>Animate CC, Audition</li><li>Maya, 3ds Max, ZBrush</li></ul></div>
+<div><h3>Contact</h3><ul><li><a class="lk" href="mailto:namanmahajan44@gmail.com">namanmahajan44@gmail.com</a></li><li><a class="lk" href="https://www.behance.net/namanmahajandesigner">Behance</a></li><li><a class="lk" href="https://github.com/namanmahajan">GitHub</a></li></ul></div></div>
+<div class="legal">© 2026 Naman Mahajan</div></div><div class="wm" aria-hidden="true">NAMAN</div></footer>
+</div>
+
+<div class="nav" id="nav" role="dialog" aria-modal="true" aria-label="Menu" inert>
+<div class="shell top"><div class="brand"><svg><use href="#mark"/></svg>Naman Mahajan</div><button class="x" data-close><svg><use href="#cross"/></svg>Close</button></div>
+<div class="shell mid"><ul><li><button data-to="home">Home</button></li><li><button data-to="work">Work</button></li><li><button data-to="experience">Experience</button></li><li><button data-to="services">Services</button></li><li><button data-to="about">About</button></li><li><button data-ask>Contact</button></li></ul></div>
+<div class="shell bot"><span>Dewas time <span class="time"></span></span><button data-ask>Start a project →</button></div></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt" inert><div class="box">
+<button class="cl" data-close aria-label="Close"><svg><use href="#cross"/></svg></button>
+<div id="ask"><span class="eyebrow">Start a project</span><h2 id="mt">Tell me what you’re making.</h2>
+<form id="form"><label>Name<input name="name" required autocomplete="name"></label><label>Project<textarea name="project" rows="5" required placeholder="What you need, the size, and your deadline"></textarea></label>
+<div class="send"><span>Opens in your email app.</span><button class="pill dark arrow">Write email<i><svg><use href="#up"/></svg></i></button></div></form></div>
+<div class="done" id="done" hidden><i><svg><use href="#mail"/></svg></i><h2>Now press send</h2><p>Your message should be open in your email app. If it isn’t, write to <a href="mailto:namanmahajan44@gmail.com">namanmahajan44@gmail.com</a>.</p><button class="pill dark" data-close>Close</button></div>
+</div></div>
+
+<script type="importmap">{"imports":{"lenis":"https://unpkg.com/lenis@1.3.23/dist/lenis.mjs"}}</script>
+<script type="module">
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const html = document.documentElement, calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Type and spacing keep growing on screens wider than 1920px
+function fit() {
+  const size = 16 - 16 * ((1920 - innerWidth) / 1920 * 100 * .6666) / 100;
+  size > 16 ? html.style.fontSize = size + 'px' : html.style.removeProperty('font-size');
+}
+fit(); addEventListener('resize', fit);
+
+// Smooth scrolling. The page still works if Lenis cannot load.
+let lenis, locked = false;
+if (!calm) import('lenis').then(({default: Lenis}) => {
+  lenis = new Lenis({smoothWheel: true}); if (locked) lenis.stop();
+  requestAnimationFrame(function raf(t) { lenis.raf(t); requestAnimationFrame(raf); });
+}).catch(() => {});
+const stopScroll = () => { locked = true; lenis?.stop(); html.style.overflow = 'hidden'; };
+const startScroll = () => { locked = false; lenis?.start(); html.style.overflow = ''; };
+const goTo = id => { const el = document.getElementById(id); lenis ? lenis.scrollTo(el) : el.scrollIntoView({behavior: calm ? 'auto' : 'smooth'}); };
+
+// Reveals
+$$('.words').forEach(h => {
+  let i = 0;
+  const split = n => [...n.childNodes].forEach(c => {
+    if (c.nodeType !== 3) return split(c);
+    const f = document.createDocumentFragment();
+    c.data.split(/(\s+)/).forEach(w => {
+      if (!w.trim()) return f.append(w);
+      const s = document.createElement('span'); s.className = 'w'; s.textContent = w; s.style.transitionDelay = i++ * 35 + 'ms'; f.append(s);
+    });
+    c.replaceWith(f);
+  });
+  split(h);
+});
+const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); } }), {rootMargin: '0px 0px -6% 0px'});
+$$('[data-r],.lines,.words').filter(e => !('gate' in e.dataset)).forEach(e => seen.observe(e));
+
+// Loader
+const loader = $('#loader'), t0 = performance.now(), FILL = calm ? 1 : 1300;
+stopScroll();
+(function tick() {
+  const t = Math.min((performance.now() - t0) / FILL, 1), p = Math.round((t < .5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2) * 100);
+  $('#fill').style.width = p + '%'; $('#num').textContent = String(p).padStart(3, '0');
+  if (t < 1) return setTimeout(tick, 16);
+  loader.classList.add('out');
+  setTimeout(() => { loader.remove(); startScroll(); $$('[data-gate]').forEach(e => e.classList.add('in')); }, calm ? 0 : 650);
+})();
+
+// Clock, always in Naman's time zone
+function clock() {
+  const f = o => new Intl.DateTimeFormat('en-GB', {timeZone: 'Asia/Kolkata', ...o}).format(new Date());
+  const [h, m] = f({hour: '2-digit', minute: '2-digit', hourCycle: 'h23'}).split(':');
+  $$('.time').forEach(e => e.textContent = (h % 12 || 12) + ':' + m + (h < 12 ? 'am' : 'pm'));
+  $('#date').textContent = f({day: 'numeric', month: 'long', year: 'numeric'});
+}
+clock(); setInterval(clock, 1000);
+
+// Hero card
+const items = [['Cartons', 'From flat dieline to finished box', 'p-box'], ['Labels', 'Every required detail in a small space', 'p-med'], ['Leaflets', 'Folded small, still easy to read', 'p-ui']];
+let at = 0;
+function slide(step) {
+  at = (at + step + items.length) % items.length;
+  const s = $('#slot'); s.style.cssText = `opacity:0;transform:translateY(${-14 * step}px)`;
+  setTimeout(() => {
+    $('small', s).textContent = items[at][0]; $('strong', s).textContent = items[at][1]; $('#cIcon use').setAttribute('href', '#' + items[at][2]);
+    $$('#dots i').forEach((d, i) => d.classList.toggle('on', i === at)); s.style.cssText = '';
+  }, 160);
+}
+$('.next').onclick = () => slide(1); $('.prev').onclick = () => slide(-1);
+
+// Menu and contact window
+let open, back;
+function show(el) {
+  if (open) hide(); else back = document.activeElement;
+  open = el; el.inert = false; el.classList.add('open'); $('#page').inert = true; stopScroll();
+  setTimeout(() => $(el.id === 'modal' ? 'input' : '[data-close]', el).focus(), 60);
+}
+function hide() {
+  if (!open) return;
+  const was = open; open = null; was.classList.remove('open'); was.inert = true; $('#page').inert = false; startScroll(); back?.focus({preventScroll: true});
+  if (was.id === 'modal') setTimeout(() => { $('#ask').hidden = false; $('#done').hidden = true; }, 300);
+}
+$$('#nav li:not([hidden]) button').forEach((b, i) => b.style.setProperty('--d', i * 45 + 80 + 'ms'));
+$('#openNav').onclick = () => show($('#nav'));
+addEventListener('keydown', e => e.key === 'Escape' && hide());
+$('#modal').addEventListener('pointerdown', e => e.target.id === 'modal' && hide());
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-to],[data-ask],[data-close]'); if (!b) return;
+  if ('ask' in b.dataset) show($('#modal')); else { hide(); if (b.dataset.to) goTo(b.dataset.to); }
+});
+$('#form').onsubmit = e => {
+  e.preventDefault(); const d = new FormData(e.target);
+  location.href = 'mailto:namanmahajan44@gmail.com?subject=' + encodeURIComponent('Project from ' + d.get('name')) + '&body=' + encodeURIComponent(d.get('project'));
+  e.target.reset(); $('#ask').hidden = true; $('#done').hidden = false;
+};
+
+// Numbers count up as they scroll into view
+const nums = $$('[data-n]');
+function count() { nums.forEach(n => { const r = n.getBoundingClientRect(), p = (innerHeight - r.top) / (innerHeight / 2 + r.height / 2); n.textContent = Math.round(Math.min(Math.max(p, 0), 1) * n.dataset.n); }); }
+if (!calm) { addEventListener('scroll', count, {passive: true}); count(); }
+
+// Liquid reveal: the cursor paints the carton artwork over the photo
+if (!calm) {
+  const box = $('#liquid'), cv = $('canvas', box), cx = cv.getContext('2d'), img = new Image();
+  const cover = document.createElement('canvas'), brush = document.createElement('canvas'), bx = brush.getContext('2d');
+  const dpr = Math.min(devicePixelRatio, 2), R = 143 * dpr, D = Math.ceil(R * 2), c = D / 2; brush.width = brush.height = D;
+  let pts = [], last = null, idle = 121;
+  const size = () => {
+    const r = box.getBoundingClientRect(); cv.width = cover.width = r.width * dpr; cv.height = cover.height = r.height * dpr;
+    if (!img.naturalWidth) return;
+    const k = Math.max(cv.width / img.naturalWidth, cv.height / img.naturalHeight), w = img.naturalWidth * k, h = img.naturalHeight * k;
+    cover.getContext('2d').drawImage(img, (cv.width - w) * .58, cv.height - h, w, h); // same crop as object-position
+  };
+  img.onload = size; img.src = 'assets/hero-artwork.jpg'; new ResizeObserver(size).observe(box);
+  addEventListener('pointermove', e => {
+    const r = box.getBoundingClientRect(), x = (e.clientX - r.left) * dpr, y = (e.clientY - r.top) * dpr;
+    if (x < -R || y < -R || x > cv.width + R || y > cv.height + R) { last = null; return; }
+    const a = last || {x, y}, n = Math.max(1, Math.min(Math.ceil(Math.hypot(x - a.x, y - a.y) / Math.max(R * .3, 1)), 60));
+    for (let i = 1; i <= n; i++) pts.push([a.x + (x - a.x) * i / n, a.y + (y - a.y) * i / n]);
+    last = {x, y};
+  }, {passive: true});
+  const g = bx.createRadialGradient(c, c, 0, c, c, R);
+  g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(.55, 'rgba(255,255,255,.82)'); g.addColorStop(1, 'rgba(255,255,255,0)');
+  (function frame() {
+    requestAnimationFrame(frame);
+    const on = pts.length > 0; idle = on ? 0 : idle + 1; if (idle > 120) return;
+    cx.globalCompositeOperation = 'destination-out'; cx.fillStyle = `rgba(0,0,0,${on ? .016 : Math.min(.016 + idle * .004, .5)})`; cx.fillRect(0, 0, cv.width, cv.height);
+    cx.globalCompositeOperation = 'source-over';
+    for (const [x, y] of pts) {
+      bx.globalCompositeOperation = 'source-over'; bx.clearRect(0, 0, D, D); bx.fillStyle = g; bx.fillRect(0, 0, D, D);
+      bx.globalCompositeOperation = 'source-in'; bx.drawImage(cover, x - c, y - c, D, D, 0, 0, D, D); cx.drawImage(brush, x - c, y - c);
+    }
+    pts = []; if (idle === 120) cx.clearRect(0, 0, cv.width, cv.height);
+  })();
+}
+
+// Category buttons
+const cats = $$('.filters button');
+function filter(name) {
+  cats.forEach(b => b.setAttribute('aria-pressed', b.textContent === name));
+  $$('#gallery figure').forEach(f => f.hidden = name !== 'All' && f.dataset.c !== name);
+}
+cats.forEach(b => b.onclick = () => filter(b.textContent));
+
+// New images uploaded to the work folder join the gallery automatically.
+// A file name that starts with a category, such as fmcg-biscuit-pack.jpg, goes in that category.
+fetch('https://api.github.com/repos/namanmahajan/namanmahajan/contents/work').then(r => r.ok ? r.json() : []).then(files => {
+  const shown = $$('#gallery img').map(i => decodeURIComponent(i.src.split('/').pop()));
+  for (const f of files.filter(f => /\.(png|jpe?g|webp|gif|svg)$/i.test(f.name) && !shown.includes(f.name)).reverse()) {
+    const words = f.name.replace(/\.\w+$/, '').split(/[-_ ]+/);
+    const cat = cats.map(b => b.textContent).find(c => c !== 'All' && c.toLowerCase() === words[0].toLowerCase()) || '';
+    if (cat) words.shift();
+    const name = words.join(' '), fig = document.createElement('figure'), a = document.createElement('a'), im = new Image(),
+          cap = document.createElement('figcaption'), tag = document.createElement('span');
+    fig.dataset.c = cat; tag.textContent = cat;
+    a.href = im.src = 'work/' + encodeURIComponent(f.name); im.alt = cap.textContent = name.charAt(0).toUpperCase() + name.slice(1);
+    cap.append(tag); a.append(im); fig.append(a, cap); $('#gallery').prepend(fig);
+  }
+  filter(cats.find(b => b.getAttribute('aria-pressed') === 'true').textContent);
+}).catch(() => {});
+</script>
+</body>
+</html>
