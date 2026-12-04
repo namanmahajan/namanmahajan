@@ -151,15 +151,9 @@ article h3{font-size:1.5rem}article p{margin-top:.5rem;max-width:30rem;font-size
 .panel ul{margin-top:3.5rem;display:grid;grid-template-columns:1fr 1fr;gap:3rem 2rem}.panel li>b{display:block;font-size:3rem;font-weight:600;letter-spacing:-.02em;line-height:1;font-variant-numeric:tabular-nums}
 .panel li>span{display:block;margin-top:.75rem;font-size:.875rem;color:rgba(255,255,255,.65)}
 
-/* footer */
-footer{position:relative;overflow:hidden;border-radius:2rem 2rem 0 0;background:var(--ink);color:#fff}
-footer .shell{position:relative;z-index:10;padding-block:5rem 2.5rem}
-.go{display:flex;flex-direction:column;align-items:flex-start;gap:2rem;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:4rem}.go h2{font-size:2.25rem}
-.cols{display:grid;gap:3rem;padding-block:4rem}.cols p{margin-top:1rem;max-width:20rem;font-size:.875rem;color:rgba(255,255,255,.65)}.cols .brand svg{color:var(--from)}
-.cols h3{font-size:.8rem;color:rgba(255,255,255,.55);margin-bottom:1rem}.cols li{margin-bottom:.6rem;font-size:.875rem}
-.lk{display:inline-block;opacity:.75;transition:.35s var(--snap);overflow-wrap:anywhere}
-.legal{border-top:1px solid rgba(255,255,255,.1);padding-top:2rem;font-size:.75rem;color:rgba(255,255,255,.6)}
-footer .wm{bottom:-1.5rem;color:rgba(255,255,255,.05)}
+/* footer: drawn by rail.js, which also sets its styles. The page's svg rule would shrink its icons. */
+#footer{min-height:47.5rem}#footer .dcf{font-family:'Onest',sans-serif}
+#footer .dcf-logo svg{width:30px;height:30px}#footer .dcf-icon,#footer .dcf-totop svg{width:18px;height:18px}#footer .dcf-squiggle{width:calc(100% + 4px);height:7px}
 
 /* overlays */
 .nav{position:fixed;inset:0;z-index:115;display:flex;flex-direction:column;background:var(--ink);color:#fff;transition:opacity .4s,visibility .4s}
@@ -185,19 +179,19 @@ input:focus,textarea:focus{border-color:rgba(17,17,17,.5);background:#fff}
 .pill:hover,.brand:hover{transform:scale(1.04)}.pill:hover i svg{transform:translate(2px,-2px)}
 header nav button:hover{transform:translateY(-2px);opacity:1}.worked li:hover{transform:translateY(-2px)}.soc a:hover svg{transform:scale(1.18)}
 .band div:hover{transform:scale(1.03)}article:hover{transform:translateY(-8px) scale(1.012)}article:hover .meta i{transform:rotate(45deg) scale(1.08)}
-.row:hover{background:var(--surface);padding-inline:2rem 1.25rem}.row:hover i{transform:translateX(5px)}.lk:hover{transform:translateX(4px);opacity:1}}
-@media (min-width:640px){.shell{padding-inline:2rem}header .shell{padding-block:1.5rem}h1,.ctr h2,#services h2,.go h2{font-size:3rem}#about h2{font-size:1.875rem}.globe>svg{font-size:16rem}
+.row:hover{background:var(--surface);padding-inline:2rem 1.25rem}.row:hover i{transform:translateX(5px)}}
+@media (min-width:640px){.shell{padding-inline:2rem}header .shell{padding-block:1.5rem}h1,.ctr h2,#services h2{font-size:3rem}#about h2{font-size:1.875rem}.globe>svg{font-size:16rem}
 .band{flex-direction:row;gap:1rem}.band div{height:10rem;font-size:2.25rem}.band .k{font-size:3rem}.bar .mid{display:block}
 article{min-height:30rem;padding:2rem}article h3{font-size:1.875rem}.row{padding:2rem 1.5rem;gap:1.5rem}.row small{width:2.5rem}.row strong{font-size:1.875rem}.row i{width:3rem;height:3rem}
 .panel{padding:4rem 2rem}.panel li>b{font-size:3.75rem}.nav li button{font-size:3.5rem}.modal{align-items:center}.box{padding:2rem}.box h2{font-size:1.875rem}#gallery{columns:2}}
 @media (min-width:640px) and (max-width:1023px){.globe{min-height:23rem}}
-@media (min-width:768px){.clock{display:flex}h1,.go h2{font-size:3.75rem}.cards,.cols{grid-template-columns:1fr 1fr}.row strong{font-size:2.25rem}.panel{padding-inline:4rem}.panel h2{font-size:2.25rem}.panel li>b{font-size:4.5rem}}
+@media (min-width:768px){.clock{display:flex}h1{font-size:3.75rem}.cards{grid-template-columns:1fr 1fr}.row strong{font-size:2.25rem}.panel{padding-inline:4rem}.panel h2{font-size:2.25rem}.panel li>b{font-size:4.5rem}}
 @media (min-width:1024px){header nav{display:block}.wm{font-size:13rem}
 #home{background:#c9c9c9}.liquid{inset:0;height:auto}
 .hgrid{display:grid;min-height:100vh;min-height:100lvh;grid-template-columns:repeat(12,1fr);gap:2.5rem;padding-block:9rem 7rem}.hl{grid-column:span 7}.hr{grid-column:span 5;align-items:flex-end}.card,.worked{width:19rem}
 #about .shell{grid-template-columns:1fr 1fr;padding-block:7rem}.globe{min-height:27rem}.globe>svg{left:-1.5rem;font-size:20rem}
 .sec{padding-bottom:7rem}#services .shell{padding-block:7rem}.row span{display:block}.panel ul{grid-template-columns:repeat(4,1fr)}
-.go{flex-direction:row;align-items:flex-end;justify-content:space-between}.cols{grid-template-columns:1.4fr 1fr 1fr 1.2fr}#gallery{columns:3}}
+#gallery{columns:3}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -320,13 +314,7 @@ article{min-height:30rem;padding:2rem}article h3{font-size:1.875rem}.row{padding
 <ul><li><b data-n="8">8</b><span>Years of experience</span></li><li><b data-n="4">4</b><span>Companies</span></li><li><b data-n="13">13</b><span>Design tools</span></li><li><b data-n="3">3</b><span>Years of multimedia training</span></li></ul></div></div></section>
 </main>
 
-<footer><div class="shell">
-<div class="go"><h2 class="lines"><span class="ln"><span>Need packaging</span></span><span class="ln" style="--d:220ms"><span>artwork?</span></span></h2><button class="pill lite arrow" data-ask>Start a project<i><svg><use href="#up"/></svg></i></button></div>
-<div class="cols"><div><div class="brand"><svg><use href="#mark"/></svg>Naman Mahajan</div><p>Packaging and graphic designer in Dewas, India.</p></div>
-<div><h3>Packaging tools</h3><ul><li>Illustrator</li><li>CorelDRAW</li><li>ArtiosCAD</li><li>PTC Creo</li></ul></div>
-<div><h3>Creative tools</h3><ul><li>Photoshop, Lightroom</li><li>Premiere Pro, After Effects</li><li>Animate CC, Audition</li><li>Maya, 3ds Max, ZBrush</li></ul></div>
-<div><h3>Contact</h3><ul><li><a class="lk" href="mailto:namanmahajan44@gmail.com">namanmahajan44@gmail.com</a></li><li><a class="lk" href="https://www.behance.net/namanmahajandesigner">Behance</a></li><li><a class="lk" href="https://github.com/namanmahajan">GitHub</a></li></ul></div></div>
-<div class="legal">© 2026 Naman Mahajan</div></div><div class="wm" aria-hidden="true">NAMAN</div></footer>
+<div id="footer"><footer class="shell"><a href="mailto:namanmahajan44@gmail.com">namanmahajan44@gmail.com</a></footer></div>
 </div>
 
 <div class="nav" id="nav" role="dialog" aria-modal="true" aria-label="Menu" inert>
@@ -431,6 +419,7 @@ $('#openNav').onclick = () => show($('#nav'));
 addEventListener('keydown', e => e.key === 'Escape' && hide());
 $('#modal').addEventListener('pointerdown', e => e.target.id === 'modal' && hide());
 document.addEventListener('click', e => {
+  const a = e.target.closest('#footer a[href^="#"]'); if (a) { e.preventDefault(); return goTo(a.hash.slice(1)); }
   const b = e.target.closest('[data-to],[data-ask],[data-close]'); if (!b) return;
   if ('ask' in b.dataset) show($('#modal')); else { hide(); if (b.dataset.to) goTo(b.dataset.to); }
 });
@@ -440,13 +429,14 @@ $('#form').onsubmit = e => {
   e.target.reset(); $('#ask').hidden = true; $('#done').hidden = false;
 };
 
-// T-shirt rail, loaded shortly before it scrolls into view. Its code is in the tshirt-rail folder.
-new IntersectionObserver((es, o) => {
+// T-shirt rail and footer, loaded shortly before they scroll into view. Their code is in the tshirt-rail folder.
+const parts = new IntersectionObserver((es, o) => {
   if (!es.some(e => e.isIntersecting)) return;
   o.disconnect();
-  const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'assets/rail.css';
-  css.onload = () => import('./assets/rail.js'); document.head.append(css);
-}, {rootMargin: '900px'}).observe($('#rail'));
+  const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'assets/rail.css?v=2';
+  css.onload = () => import('./assets/rail.js?v=2'); document.head.append(css);
+}, {rootMargin: '900px'});
+[$('#rail'), $('#footer')].forEach(e => parts.observe(e));
 addEventListener('rail', e => e.detail ? stopScroll() : startScroll());
 
 // Numbers count up as they scroll into view
